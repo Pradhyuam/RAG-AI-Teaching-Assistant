@@ -1,3 +1,45 @@
+📚 Overview
+
+RAG AI Teaching Assistant is an AI-powered educational application that converts YouTube lecture videos into an intelligent, searchable knowledge base. The system extracts audio from lectures, transcribes spoken content, generates semantic embeddings, and leverages a Retrieval-Augmented Generation (RAG) pipeline to answer context-aware student queries accurately.
+
+Instead of manually searching through lengthy lecture videos, users can ask natural language questions and receive relevant answers grounded in the lecture content.
+
+✨ Features
+🎥 Process YouTube lecture videos.
+🎙️ Extract lecture audio using FFmpeg.
+📝 Transcribe speech into searchable text using Whisper.
+🧠 Generate semantic embeddings using OpenAI Embeddings.
+🤖 Context-aware question answering powered by Llama 3 (Ollama).
+⚡ Retrieval-Augmented Generation (RAG) pipeline for accurate responses.
+📖 Interactive educational assistant for efficient learning.
+
+
+🛠️ Tech Stack
+Programming Language
+Python
+AI Models
+Whisper
+OpenAI Embeddings
+Llama 3 (Ollama)
+Media Processing
+FFmpeg
+Libraries
+Pandas
+NumPy
+Requests
+Ollama
+OpenAI API
+
+
+⚙️ Workflow
+Input YouTube lecture video.
+Extract audio using FFmpeg.
+Transcribe speech using Whisper.
+Generate semantic embeddings using OpenAI Embeddings.
+Retrieve relevant lecture context.
+Generate context-aware responses using Llama 3 via Ollama.
+Return accurate answers to student queries.
+
 # How to use this RAG AI Teaching assistant on your own data
 ## Step 1 - Collect your videos
 Move all your video files to the videos folder
